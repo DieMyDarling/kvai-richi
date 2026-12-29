@@ -1,0 +1,19 @@
+{
+  "input": "synthetic photos and clips",
+  "style": "smooth",
+  "seed": 42,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "codec_type": "video"
+  },
+  "seconds": 12,
+  "frames": 360,
+  "audio_streams": 0,
+  "source_segments": 5,
+  "decoded_without_errors": true,
+  "edit_wall_seconds": 109.69
+}

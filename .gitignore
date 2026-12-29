@@ -1,0 +1,13 @@
+/media/
+/work/
+/cache/
+/output/
+/vendor/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.session
+*.sqlite*

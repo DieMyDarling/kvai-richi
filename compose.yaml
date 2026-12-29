@@ -1,0 +1,8 @@
+services:
+  editor:
+    build:
+      context: .
+      target: editor
+    network_mode: none
+    volumes:
+      - ./work:/work

@@ -1,0 +1,57 @@
+[output]
+width = 1080
+height = 1920
+fps = 30
+codec = "libx264"
+crf = 20
+preset = "medium"
+threads = 4
+
+[normalization]
+crf = 18
+preset = "fast"
+crop_tolerance = 0.06
+tonemap = "natural"
+nominal_peak = 100.0
+hdr_peak_nits = 1000.0
+photo_supersample = 2
+
+[reel]
+duration = 20.0
+min_duration = 5.0
+min_clip_duration = 1.5
+max_clip_duration = 3.5
+boundary_margin = 0.08
+
+[photos]
+min_duration = 1.8
+max_duration = 2.8
+max_zoom = 1.07
+shortage_max_duration = 5.0
+
+[media_mix]
+video_weight = 0.75
+photo_weight = 0.25
+
+[transitions]
+cut_weight = 0.65
+dissolve_weight = 0.20
+fade_weight = 0.075
+smooth_weight = 0.075
+min_duration = 0.2
+max_duration = 0.45
+
+[analysis]
+edge_seconds = 5.0
+proxy_width = 360
+proxy_height = 640
+fps = 12
+window_seconds = 0.5
+good_seconds = 0.65
+pre_roll = 0.2
+analyze_end = true
+prefer_motion_start = false
+
+[history]
+half_life_days = 7.0
+usage_penalty = 0.3

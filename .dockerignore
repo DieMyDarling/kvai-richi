@@ -1,0 +1,13 @@
+*
+!src/
+!src/**
+!config/
+!config/default.toml
+!scripts/
+!scripts/*.py
+!tests/
+!tests/*.py
+!make_reel.py
+!requirements*.txt
+!pytest.ini
+**/__pycache__
